@@ -1,13 +1,14 @@
-name: Second workflow
-on: push
+name: Second workflow #this is the name of the workflwow which is created
+
+on: push # this is the event which will trigger the workflow
 jobs:
-    first-job:
-        runs-on: ubuntu-latest
-        steps:
-            - name: Hello github actions
-              run: echo "this is the second github workflow action"
-    bye-job:
-        runs-on: ubuntu-latest
-        steps:
-            - name: Bye Github Actions
-              run:  echo "Bye Github Actions"        
+  first-job: #this is the name of the task which will run in the workflow
+    runs-on: ubuntu-latest #this is the runner which will run the job
+    steps: #this is the steps which will run in the job
+      - name: Hello github actions
+        run: echo "this is the second github workflow action" #this tell which command will run in the job
+  bye-job: # this is second task which will run in the workflow
+    runs-on: ubuntu-latest #this is the runner which will run the job
+    steps: #this is the steps which will run in the job
+      - name: Bye Github Actions
+        run: echo "Bye Github Actions" #this tell which command will run in the job
