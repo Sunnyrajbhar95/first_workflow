@@ -1,6 +1,8 @@
 name: Second workflow #this is the name of the workflwow which is created
 
-on: push # this is the event which will trigger the workflow
+on: 
+    push: # this is the event which will trigger the workflow
+    workflow_dispatch: # this is the event which will trigger the workflow
 jobs:
   first-job: #this is the name of the task which will run in the workflow
     runs-on: ubuntu-latest #this is the runner which will run the job
