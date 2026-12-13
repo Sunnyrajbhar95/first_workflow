@@ -18,6 +18,7 @@ jobs:
       - name: "validate-js"
         run: test -f index.js
   validate-code:
+    needs: [validate-html, validate-js]
     runs-on: ubuntu-latest
     steps:
       - name: "get-repo-code"
