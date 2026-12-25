@@ -6,5 +6,8 @@ jobs:
     steps:
       - name: Hello github actions
         run: echo "this is the first github workflow action"
-      - name: Bye Github Actions
-        run:  echo "Bye Github Actions"
+    
+        
+      - name: intentional error
+        run: exit 1
+ 
