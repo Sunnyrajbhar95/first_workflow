@@ -1,16 +1,15 @@
-
 name: third workflow
+
 on:
-    workflow_run:
-        workflows: ["First workflow"]
-        types:
-            - completed
+  workflow_run:
+    workflows: ["First workflow"]
+    types:
+      - completed
 
 jobs:
-   third-job:
+  third-job:
     runs-on: ubuntu-latest
     steps:
       - name: Hello github actions
         run: echo "this is the third github workflow action"
-      - name: Bye Github Actions
-        run:  echo "Bye Github Actions"
+
